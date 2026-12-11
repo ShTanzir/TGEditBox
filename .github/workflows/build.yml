@@ -1,4 +1,4 @@
-name: Build TG EditBox
+name: Build TG EditBox SH
 on:
   push:
     branches: [main, master]
